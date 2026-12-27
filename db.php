@@ -1,7 +1,7 @@
 <?php
 $host     = "127.0.0.1";
 $username = "root";
-$password = "fasi1@mysql"; // Jo password aapne MySQL Workbench mein lagaya tha
+$password = "YOUR_PASSWORD_HERE"; 
 $database = "student_marketplace";
 $port     = 3306;
 
