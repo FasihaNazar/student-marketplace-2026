@@ -21,7 +21,7 @@ Student Marketplace is a web-based platform where university students can buy an
    $host     = "localhost";
    $username = "root";
    $password = ""; 
-   $database = "marketplace";
+   $database = "student-marketplace";
 
  Team Roles:
 
